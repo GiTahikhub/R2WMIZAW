@@ -3,6 +3,7 @@ body {
   background-image: url("https://raw.githubusercontent.com/GiTahikhub/R2WMIZAW/refs/heads/main/images.jpeg");
   background-repeat: no-repeat;
   background-position: center;
+  background-size: cover;
   font-family: Tahoma, Verdana, Arial, sans-serif;
   font-size: 13px;
   color: #000;
